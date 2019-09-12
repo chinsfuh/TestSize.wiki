@@ -1,7 +1,6 @@
-# Hello  
-## Welcome 
-### To Github
-#### Programming Language
+# Hello Welcome To Github
+## Welcome To STIW3054
+### Programming Language
 
 1. Java
 1. Python
